@@ -1,0 +1,18 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies (if we add any)
+node_modules/
+npm-debug.log
+
+# Build artifacts
+dist/
+build/
